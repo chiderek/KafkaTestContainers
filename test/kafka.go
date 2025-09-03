@@ -22,7 +22,8 @@ var globalKc *globalKafkaContainer
 func InitKafka(ctx context.Context) {
 
 	kafkaContainer, err := testContainersKafka.Run(ctx,
-		"confluentinc/confluent-local:7.5.0",
+		// "confluentinc/confluent-local:7.5.0",
+		"confluentinc/cp-kafka:7.2.15",
 		testContainersKafka.WithClusterID("test-cluster"),
 	)
 
