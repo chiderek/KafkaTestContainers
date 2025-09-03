@@ -1,0 +1,3 @@
+
+podman system service -t 0 unix:///tmp/podman.sock &
+export DOCKER_HOST=unix:///tmp/podman.sock
